@@ -6,6 +6,11 @@ A few notables:
 - [pdoc](https://pdoc3.github.io/pdoc/)
 
 
+[pytest-notebook](https://pypi.org/project/pytest-notebook/): A pytest plugin for regression testing and regenerating Jupyter Notebooks.
+
+
+
+
 
 
 
