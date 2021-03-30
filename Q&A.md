@@ -1,3 +1,6 @@
+# Markdown to ReStructuredText (md2rst)
+
+https://www.sphinx-doc.org/en/master/usage/markdown.html
 
 
 # How to add/transform docs in modules
