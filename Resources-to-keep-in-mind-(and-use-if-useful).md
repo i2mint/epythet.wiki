@@ -8,6 +8,7 @@ A few notables:
 
 [pytest-notebook](https://pypi.org/project/pytest-notebook/): A pytest plugin for regression testing and regenerating Jupyter Notebooks.
 
+[Docs as code](https://www.writethedocs.org/guide/docs-as-code/)
 
 
 
