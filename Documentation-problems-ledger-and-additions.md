@@ -1,3 +1,6 @@
+Note: pylint may have stuff to diagnose stuff missing in docstrings. 
+Have a look there before looking elsewhere.
+
 # Main problems
 This is a place to collect observations on mistakes us humans make when writing docs. 
 
@@ -9,6 +12,11 @@ for use to find or write tools to diagnose (and possibly repair) these kinds of 
 * Not skipping a line before a doctest block
 * Not skipping a line after a doctest block
 * copyright: it says ©NO COPYRIGHT, also needs the date of generation
+* Missing argument or return description (perhaps better have nothing than an empty "Return-" or arg name without description?
+
+![image](https://user-images.githubusercontent.com/1906276/146278145-6062bcd6-7552-448c-b1a0-4172266655d2.png)
+
+
 
 # Nice to haves
 
