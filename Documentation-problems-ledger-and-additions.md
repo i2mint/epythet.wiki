@@ -1,6 +1,10 @@
 Note: pylint may have stuff to diagnose stuff missing in docstrings. 
 Have a look there before looking elsewhere.
 
+[Pylint reference](https://pylint.pycqa.org/en/latest/technical_reference/features.html)
+[Pylint features](https://docs.pylint.org/en/1.6.0/features.html)
+
+
 # Main problems
 This is a place to collect observations on mistakes us humans make when writing docs. 
 
